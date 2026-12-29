@@ -5,7 +5,7 @@ An updated version of the first widely available (and quite portable) DEFSYSTEM 
 
 |---------+-----------------------------------------------------------------|
 | source  | git:https://gitlab.common-lisp.net/mantoniotti/mk-defsystem.git |
-| commit  | bab7da8                                                         |
+| commit  | b789987                                                         |
 | systems | mk-defsystem                                                    |
 |---------+-----------------------------------------------------------------|
  
